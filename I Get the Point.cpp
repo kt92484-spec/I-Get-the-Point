@@ -86,7 +86,7 @@ int main() {
     if (p1 == p2) {
         cout << "The two points are equal." << endl;
     }
-    else {
+    else if (p1 != p2) {
         cout << "The two points are not equal." << endl;
     }
     cout << "The distance between points 1 and 2 is " << p1 - p2 << endl;
